@@ -1,0 +1,3 @@
+Gitリポジトリの作成
+リポジトリとreadme.mdの作成
+GitBashやや
